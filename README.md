@@ -33,4 +33,4 @@ python main.py "fix the bug in the calculator" --verbose
 
 ## Why it exists
 
-Production agent frameworks (Agno, LangChain, the OpenAI Agents SDK) wrap this exact loop in abstractions. Writing it raw once makes those abstractions legible. The same pattern, scaled up, powers my final-year project [DDAI](https://github.com/razi03/DDAI), a multi-agent AI workspace.
+Production agent frameworks (Agno, LangChain, the OpenAI Agents SDK) wrap this exact loop in abstractions. Writing it raw once makes those abstractions legible. The same pattern, scaled up, powers [Castiro](https://github.com/razi03/castiro), a multi-agent AI workspace.
